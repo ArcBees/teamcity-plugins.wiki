@@ -1,1 +1,1 @@
-Welcome to the teamcity-plugins wiki!
+[[Configuring Bitbucket Pull Requests Plugin]]
