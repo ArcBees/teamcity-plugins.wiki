@@ -1,5 +1,5 @@
 ## Downloading the plugin
-Our TeamCity server always have the latest build available as an artifact. You can find it [here](http://teamcity.arcbees.com/viewType.html?buildTypeId=TeamCityPlugins_CompileMaster)
+Our TeamCity server always have the latest build available as an artifact. You can find it [here](http://teamcity.arcbees.com/repository/download/TeamCityPlugins_CompileMaster/.lastFinished/pullrequests/target/pullrequests.zip)
 
 ## Installing the plugin
 Please refer to TeamCity's guide on [how to install an external plugin](http://confluence.jetbrains.com/display/TCD8/Installing+Additional+Plugins)
