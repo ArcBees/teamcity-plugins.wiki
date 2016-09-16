@@ -13,5 +13,14 @@ In the **Build Triggers** section, click on the **Add new trigger** button. If t
 
 ![Configuring the plugin](http://www.ultraimg.com/images/BvAt3.png)
 
+## Fields
+- **Server URL**: URL of BitBucket server, e.g. _https://bitbucket.org_
+- **User Name**: User that can log into above server e.g. bob@foo.com
+- **Password**: Password for above user
+- **Owner**: The string appearing in your BitBucket URL after the root, e.g. my_org for _https://bitbucket.org/my_org/_
+- **Repository**: Name of the repository, as appears in it's BitBucket URL
+- **Base branch**: Build PR's that target this branch, e.g. _refs/heads/master_
+
+
 The user name used should have access to comment on pull requests in the repository, as the plugin will use those credentials to write if the build is successful or not.
 
